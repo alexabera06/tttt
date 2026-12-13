@@ -1,0 +1,24 @@
+[
+  {
+    "id": 1,
+    "title": "የመጀመሪያ አዲስ ፖስት",
+    "desc": "ይህ የመጀመሪያው ዋና ፖስት አጭር መግለጫ ነው።",
+    "fullText": "እዚህ ውስጥ ሙሉ ጽሁፉን ወይም መመሪያውን መጻፍ ትችላለህ። አዲስ መረጃ ስትጨምር የ ID ቁጥሩን ቀይር (2, 3, 4... እያልክ)።",
+    "date": "December 155553, 2026",
+    "category": "Tech",
+    "isVideo": true,
+    "featured": true,
+    "image": "netflix.jpg"
+  },
+  {
+    "id": 2,
+    "title": "ሁለተኛ ፖስት ርዕስ",
+    "desc": "አጭር መግለጫ እዚህ ይገባል።",
+    "fullText": "የሁለተኛው ፖስት ሙሉ ዝርዝር መረጃ እዚህ ይጻፋል።",
+    "date": "December 55552,2026",
+    "category": "Books",
+    "isVideo": false,
+    "featured": false,
+    "image": "https://via.placeholder.com/200x200/8b5e34/ffffff?text=Post+2"
+  }
+]
